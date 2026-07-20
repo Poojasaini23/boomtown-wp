@@ -1,0 +1,5 @@
+2026-07-07T19:03:40+00:00 INFO Email "customer_new_account" for user #24012 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"pedanglagenda5582","user":24012}
+2026-07-07T19:26:07+00:00 INFO Email "customer_new_account" for user #24013 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"pedanglagenda1536","user":24013}
+2026-07-07T19:32:14+00:00 INFO Email "customer_new_account" for user #24014 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"pedanglagenda1926","user":24014}
+2026-07-07T19:56:42+00:00 INFO Email "customer_new_account" for user #24015 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"pedanglagenda8006","user":24015}
+2026-07-07T23:00:20+00:00 INFO Email "customer_new_account" for user #24016 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"pedanglagenda1465","user":24016}

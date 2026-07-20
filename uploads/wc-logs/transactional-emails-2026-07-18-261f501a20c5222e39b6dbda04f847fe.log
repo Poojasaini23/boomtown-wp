@@ -1,0 +1,3 @@
+2026-07-18T22:28:52+00:00 INFO Email "customer_new_account" for user #24028 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"pedanglagenda3010","user":24028}
+2026-07-18T22:42:28+00:00 INFO Email "customer_new_account" for user #24029 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"pedanglagenda2336","user":24029}
+2026-07-18T22:44:49+00:00 INFO Email "customer_new_account" for user #24030 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"pedanglagenda3251","user":24030}

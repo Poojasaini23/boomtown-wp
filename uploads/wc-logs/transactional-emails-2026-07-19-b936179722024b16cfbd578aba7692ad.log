@@ -1,0 +1,2 @@
+2026-07-19T03:34:19+00:00 INFO Email "customer_new_account" for user #24031 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"maynard-maynard78","user":24031}
+2026-07-19T03:35:44+00:00 INFO Email "customer_new_account" for user #24032 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"javier.javier26","user":24032}

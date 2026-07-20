@@ -1,0 +1,10 @@
+2026-07-03T19:37:50+00:00 INFO Email "customer_new_account" for user #23907 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"085qgpuxy3wso","user":23907}
+2026-07-03T19:40:39+00:00 INFO Email "customer_new_account" for user #23908 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"7v9xk0dc4q","user":23908}
+2026-07-03T19:40:54+00:00 INFO Email "customer_new_account" for user #23909 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"pax0bcs3lguq","user":23909}
+2026-07-03T19:40:58+00:00 INFO Email "customer_new_account" for user #23910 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"dp3rqiewj","user":23910}
+2026-07-03T19:41:20+00:00 INFO Email "customer_new_account" for user #23911 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"4eik7znol9","user":23911}
+2026-07-03T19:41:22+00:00 INFO Email "customer_new_account" for user #23912 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"x1gwdsnrb2","user":23912}
+2026-07-03T19:46:44+00:00 INFO Email "customer_new_account" for user #23913 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"xsha4o1jcigb","user":23913}
+2026-07-03T19:49:15+00:00 INFO Email "customer_new_account" for user #23914 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"acdgbuh97","user":23914}
+2026-07-03T19:50:52+00:00 INFO Email "customer_new_account" for user #23915 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"gmh8xopv3cib","user":23915}
+2026-07-03T19:57:08+00:00 INFO Email "customer_new_account" for user #23916 sent CONTEXT: {"email_type":"customer_new_account","status":"sent","recipient":"038vwpbfy","user":23916}
